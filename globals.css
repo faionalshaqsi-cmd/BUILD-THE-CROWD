@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@font-face{font-family:'Lyon';src:url('/fonts/lyon_bold.otf') format('opentype');font-display:swap}
+html,body{font-family:'Lyon',sans-serif;font-synthesis:none;background:#30165C;color:#fff;overflow-x:hidden}
+.bg-stage{background:radial-gradient(120% 80% at 50% 0%,#6336A5 0%,#30165C 65%)}
+.glass{background:rgba(255,255,255,.08);border:1px solid rgba(187,162,232,.3);backdrop-filter:blur(10px);border-radius:28px}
+.enter{animation:enter .9s cubic-bezier(.3,1.5,.5,1) both}
+.float{animation:float 3.2s ease-in-out infinite}
+.spot{filter:drop-shadow(0 0 18px #D6A51D) drop-shadow(0 0 40px #D6A51D);z-index:5;transform:scale(1.25)}
+.tick{animation:tick .5s ease}
+.confetti{position:absolute;top:-20px;width:10px;height:16px;border-radius:2px;animation:fall linear forwards}
+@keyframes enter{0%{opacity:0;transform:translateY(-80px) scale(.2)}100%{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes tick{40%{transform:scale(1.15);color:#FFF6D8}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
